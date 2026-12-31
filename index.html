@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mental Health Media vs Perception</title>
+<style>
+:root {
+  --bg: #faf8fc;
+  --text: #4a4458;
+  --muted: #8b7fa3;
+  --lavender: #e9d5ff;
+  --peach: #fed7aa;
+  --mint: #a7f3d0;
+  --soft-blue: #bfdbfe;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.4; }
+.container { max-width: 1000px; margin: 0 auto; padding: 2rem 1.5rem; }
+header { text-align: center; margin-bottom: 2.5rem; }
+header h1 { font-size: 1.8rem; font-weight: 500; color: #6b5b95; }
+header p { color: var(--muted); margin-top: 0.4rem; font-size: 0.95rem; }
+.legend { display: flex; justify-content: center; gap: 2rem; margin-bottom: 2.5rem; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--muted); }
+.legend-item img { width: 36px; height: 36px; border-radius: 8px; object-fit: cover; }
+.countries { display: flex; flex-direction: column; gap: 1.8rem; }
+.country { display: grid; grid-template-columns: 140px 1fr 1fr; gap: 1.5rem; align-items: center; padding: 1.2rem 0; border-bottom: 1px solid #f0eaf8; }
+.country:last-child { border-bottom: none; }
+.country-name { font-weight: 600; font-size: 1.1rem; color: #5b4b8a; }
+.media, .perception { display: flex; align-items: center; gap: 0.8rem; }
+.media img, .perception img { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; flex-shrink: 0; }
+.media p, .perception p { font-size: 0.88rem; color: var(--text); }
+.alignment { text-align: center; font-size: 0.8rem; font-weight: 500; margin-top: 0.3rem; }
+.strong { color: #059669; }
+.partial { color: #d97706; }
+.gap { color: #dc2626; }
+.footer { margin-top: 2.5rem; text-align: center; font-size: 0.8rem; color: var(--muted); }
+.footer a { color: #7c6aad; text-decoration: none; }
+@media (max-width: 700px) {
+  .country { grid-template-columns: 1fr; gap: 0.8rem; text-align: left; }
+  .media, .perception { justify-content: flex-start; }
+  .alignment { text-align: left; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>How Media Shapes Mental Health Perception</h1>
+    <p>Pictorial comparison of legacy news and fiction against population attitudes</p>
+  </header>
+  <div class="legend">
+    <div class="legend-item"><img src="imagine_images/5121a17e-baa2-47f3-9aaa-e4f8f5f1ce97.jpg" alt="News"><span>News framing</span></div>
+    <div class="legend-item"><img src="imagine_images/318bd2ab-bd36-4811-83e6-939aa6ece0ba.jpg" alt="Fiction"><span>Fictional media</span></div>
+    <div class="legend-item"><img src="imagine_images/fca9c1a6-9f6e-4b0f-8ba2-4fe2da40c04a.jpg" alt="Distance"><span>High social distance</span></div>
+    <div class="legend-item"><img src="imagine_images/c5b8edc5-3556-410f-a57f-9c1d6ed8b76c.jpg" alt="Connection"><span>Improving attitudes</span></div>
+  </div>
+  <div class="countries">
+    <div class="country">
+      <div class="country-name">India</div>
+      <div class="media">
+        <img src="imagine_images/5121a17e-baa2-47f3-9aaa-e4f8f5f1ce97.jpg" alt="Negative news">
+        <p>Strong negative news + historically negative Bollywood</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/fca9c1a6-9f6e-4b0f-8ba2-4fe2da40c04a.jpg" alt="High distance">
+        <p>~80–85% treatment gap · high concealment of mental health issues</p>
+      </div>
+    </div>
+    <div class="alignment strong">Strong alignment — media reinforces stigma</div>
+    <div class="country">
+      <div class="country-name">UK</div>
+      <div class="media">
+        <img src="imagine_images/c5b8edc5-3556-410f-a57f-9c1d6ed8b76c.jpg" alt="Improving">
+        <p>Clear reduction in stigmatising news coverage</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/c5b8edc5-3556-410f-a57f-9c1d6ed8b76c.jpg" alt="Improving">
+        <p>Highest share saying stigma is declining · documented attitude shifts</p>
+      </div>
+    </div>
+    <div class="alignment strong">Strong alignment — media improvement matches public change</div>
+    <div class="country">
+      <div class="country-name">Germany</div>
+      <div class="media">
+        <img src="imagine_images/5121a17e-baa2-47f3-9aaa-e4f8f5f1ce97.jpg" alt="Split">
+        <p>Diagnosis-specific: schizophrenia more negative, depression more neutral</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/c5b8edc5-3556-410f-a57f-9c1d6ed8b76c.jpg" alt="Lower stigma">
+        <p>Lowest overall stigma in cross-national studies · same diagnosis split</p>
+      </div>
+    </div>
+    <div class="alignment strong">Strong alignment — media mirrors public pattern</div>
+    <div class="country">
+      <div class="country-name">Japan</div>
+      <div class="media">
+        <img src="imagine_images/fca9c1a6-9f6e-4b0f-8ba2-4fe2da40c04a.jpg" alt="Silence">
+        <p>Cultural silence amplified by media</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/fca9c1a6-9f6e-4b0f-8ba2-4fe2da40c04a.jpg" alt="High distance">
+        <p>Highest social distance · only 54% willing to seek treatment</p>
+      </div>
+    </div>
+    <div class="alignment strong">Strong alignment — media reinforces high social distance</div>
+    <div class="country">
+      <div class="country-name">US</div>
+      <div class="media">
+        <img src="imagine_images/5121a17e-baa2-47f3-9aaa-e4f8f5f1ce97.jpg" alt="News">
+        <p>Violence framing in news · variable fictional films</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/318bd2ab-bd36-4811-83e6-939aa6ece0ba.jpg" alt="Mixed">
+        <p>Moderate stigma · higher help-seeking than Japan · danger perception elevated</p>
+      </div>
+    </div>
+    <div class="alignment partial">Partial — news raises danger; positive films can counteract</div>
+    <div class="country">
+      <div class="country-name">Vietnam</div>
+      <div class="media">
+        <img src="imagine_images/318bd2ab-bd36-4811-83e6-939aa6ece0ba.jpg" alt="Growing">
+        <p>Growing awareness coverage · variable quality</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/fca9c1a6-9f6e-4b0f-8ba2-4fe2da40c04a.jpg" alt="Barrier">
+        <p>High help-seeking gap · face-saving stigma remains dominant</p>
+      </div>
+    </div>
+    <div class="alignment partial">Moderate — awareness rising but stigma barriers persist</div>
+    <div class="country">
+      <div class="country-name">Bhutan</div>
+      <div class="media">
+        <img src="imagine_images/318bd2ab-bd36-4811-83e6-939aa6ece0ba.jpg" alt="Limited">
+        <p>Limited media studies</p>
+      </div>
+      <div class="perception">
+        <img src="imagine_images/c5b8edc5-3556-410f-a57f-9c1d6ed8b76c.jpg" alt="Systems">
+        <p>Limited attitude data · active service systems</p>
+      </div>
+    </div>
+    <div class="alignment gap">Data gap — insufficient media and perception evidence</div>
+  </div>
+  <div class="footer">
+    Qualitative synthesis from secondary literature and public surveys.<br>
+    <a href="https://github.com/cafeco09/mental-health-media-study">View full data on GitHub</a>
+  </div>
+</div>
+</body>
+</html>
