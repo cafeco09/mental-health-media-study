@@ -11,29 +11,30 @@
   --muted: #8b7fa3;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.35; }
-.container { max-width: 1100px; margin: 0 auto; padding: 1.2rem 1rem; }
-header { text-align: center; margin-bottom: 1rem; }
-header h1 { font-size: 1.4rem; font-weight: 500; color: #6b5b95; }
-header p { color: var(--muted); font-size: 0.85rem; }
-.legend { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 1rem; flex-wrap: wrap; font-size: 0.8rem; }
-.legend-item { display: flex; align-items: center; gap: 0.4rem; color: var(--muted); }
-.icon { width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; }
-.countries { display: flex; flex-direction: column; gap: 0.6rem; }
-.country { display: grid; grid-template-columns: 90px 1fr 1fr 1fr; gap: 0.6rem; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid #f0eaf8; }
+html, body { height: 100%; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.4; display: flex; flex-direction: column; }
+.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.5rem; flex: 1; display: flex; flex-direction: column; }
+header { text-align: center; margin-bottom: 1.2rem; }
+header h1 { font-size: 1.8rem; font-weight: 500; color: #6b5b95; }
+header p { color: var(--muted); font-size: 1rem; margin-top: 0.3rem; }
+.legend { display: flex; justify-content: center; gap: 2rem; margin-bottom: 1.5rem; flex-wrap: wrap; font-size: 0.95rem; }
+.legend-item { display: flex; align-items: center; gap: 0.5rem; color: var(--muted); }
+.icon { width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+.countries { display: flex; flex-direction: column; gap: 0.8rem; flex: 1; }
+.country { display: grid; grid-template-columns: 110px 1fr 1fr 1fr; gap: 1rem; align-items: center; padding: 0.7rem 0; border-bottom: 1px solid #f0eaf8; }
 .country:last-child { border-bottom: none; }
-.country-name { font-weight: 600; font-size: 0.95rem; color: #5b4b8a; }
-.col { display: flex; align-items: center; gap: 0.5rem; }
-.col .icon { width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0; }
-.col p { font-size: 0.75rem; }
-.alignment { grid-column: 1 / -1; text-align: center; font-size: 0.75rem; font-weight: 500; margin-top: 0.2rem; }
+.country-name { font-weight: 600; font-size: 1.15rem; color: #5b4b8a; }
+.col { display: flex; align-items: center; gap: 0.7rem; }
+.col .icon { width: 48px; height: 48px; border-radius: 10px; flex-shrink: 0; font-size: 1.3rem; }
+.col p { font-size: 0.9rem; }
+.alignment { grid-column: 1 / -1; text-align: center; font-size: 0.9rem; font-weight: 500; margin-top: 0.3rem; }
 .strong { color: #059669; }
 .partial { color: #d97706; }
 .gap { color: #dc2626; }
-.footer { margin-top: 1rem; text-align: center; font-size: 0.75rem; color: var(--muted); }
+.footer { margin-top: 1.2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
 .footer a { color: #7c6aad; text-decoration: none; }
-@media (max-width: 800px) {
-  .country { grid-template-columns: 1fr; gap: 0.4rem; }
+@media (max-width: 900px) {
+  .country { grid-template-columns: 1fr; gap: 0.5rem; }
   .alignment { text-align: left; }
 }
 </style>
@@ -42,7 +43,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
 <div class="container">
   <header>
     <h1>How Media Shapes Mental Health Perception</h1>
-    <p>Legacy news vs film — pictorial comparison against population attitudes</p>
+    <p>Legacy news vs film — which contributes more to negative perception</p>
   </header>
 
   <div class="legend">
@@ -60,7 +61,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Historically negative Bollywood; some positive shifts</p></div>
       <div class="col"><div class="icon" style="background:#fee2e2">🚫</div><p>~80–85% treatment gap</p></div>
     </div>
-    <div class="alignment strong">Strong alignment — both media reinforce stigma</div>
+    <div class="alignment strong">More negative: <strong>Both</strong> — media reinforce stigma</div>
 
     <div class="country">
       <div class="country-name">UK</div>
@@ -68,7 +69,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Limited specific film data</p></div>
       <div class="col"><div class="icon" style="background:#d1fae5">🤝</div><p>Highest % saying stigma declining</p></div>
     </div>
-    <div class="alignment strong">Strong alignment — news improvement matches public change</div>
+    <div class="alignment strong">More negative: <strong>Neither</strong> — news improvement matches public change</div>
 
     <div class="country">
       <div class="country-name">Germany</div>
@@ -76,7 +77,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Content-dependent effects</p></div>
       <div class="col"><div class="icon" style="background:#d1fae5">🤝</div><p>Lowest overall stigma; same diagnosis split</p></div>
     </div>
-    <div class="alignment strong">Strong alignment — media mirrors public pattern</div>
+    <div class="alignment strong">More negative: <strong>Legacy</strong> — media mirrors public pattern</div>
 
     <div class="country">
       <div class="country-name">Japan</div>
@@ -84,7 +85,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Mixed anime/film; limited data</p></div>
       <div class="col"><div class="icon" style="background:#fee2e2">🚫</div><p>Highest social distance; 54% treatment-seeking</p></div>
     </div>
-    <div class="alignment strong">Strong alignment — media reinforces high distance</div>
+    <div class="alignment strong">More negative: <strong>Legacy</strong> — media reinforces high distance</div>
 
     <div class="country">
       <div class="country-name">US</div>
@@ -92,7 +93,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Variable films; positive ones can reduce stigma</p></div>
       <div class="col"><div class="icon" style="background:#fee2e2">🚫</div><p>Moderate stigma; elevated danger perception</p></div>
     </div>
-    <div class="alignment partial">Partial — news raises danger; films can counteract</div>
+    <div class="alignment partial">More negative: <strong>Legacy</strong> — news raises danger; films can counteract</div>
 
     <div class="country">
       <div class="country-name">Vietnam</div>
@@ -100,7 +101,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Emerging interactive drama</p></div>
       <div class="col"><div class="icon" style="background:#fee2e2">🚫</div><p>High help-seeking gap; face-saving stigma</p></div>
     </div>
-    <div class="alignment partial">Moderate — awareness rising but barriers persist</div>
+    <div class="alignment partial">More negative: <strong>Neither dominant</strong> — awareness rising but barriers persist</div>
 
     <div class="country">
       <div class="country-name">Bhutan</div>
@@ -108,7 +109,7 @@ header p { color: var(--muted); font-size: 0.85rem; }
       <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Limited film data</p></div>
       <div class="col"><div class="icon" style="background:#d1fae5">🤝</div><p>Limited attitude data; active systems</p></div>
     </div>
-    <div class="alignment gap">Data gap — insufficient evidence</div>
+    <div class="alignment gap">More negative: <strong>Data gap</strong> — insufficient evidence</div>
   </div>
 
   <div class="footer">
