@@ -13,28 +13,28 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { height: 100%; }
 body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.4; display: flex; flex-direction: column; }
-.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1.5rem; flex: 1; display: flex; flex-direction: column; }
-header { text-align: center; margin-bottom: 1.2rem; }
-header h1 { font-size: 1.8rem; font-weight: 500; color: #6b5b95; }
-header p { color: var(--muted); font-size: 1rem; margin-top: 0.3rem; }
-.legend { display: flex; justify-content: center; gap: 2rem; margin-bottom: 1.5rem; flex-wrap: wrap; font-size: 0.95rem; }
+.container { max-width: 1200px; margin: 0 auto; padding: 1.2rem 1.2rem; flex: 1; display: flex; flex-direction: column; }
+header { text-align: center; margin-bottom: 1rem; }
+header h1 { font-size: 1.7rem; font-weight: 500; color: #6b5b95; }
+header p { color: var(--muted); font-size: 0.95rem; margin-top: 0.2rem; }
+.legend { display: flex; justify-content: center; gap: 1.8rem; margin-bottom: 1.2rem; flex-wrap: wrap; font-size: 0.9rem; }
 .legend-item { display: flex; align-items: center; gap: 0.5rem; color: var(--muted); }
-.icon { width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
-.countries { display: flex; flex-direction: column; gap: 0.8rem; flex: 1; }
-.country { display: grid; grid-template-columns: 110px 1fr 1fr 1fr; gap: 1rem; align-items: center; padding: 0.7rem 0; border-bottom: 1px solid #f0eaf8; }
+.icon { width: 34px; height: 34px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+.countries { display: flex; flex-direction: column; gap: 0.65rem; flex: 1; }
+.country { display: grid; grid-template-columns: 110px 1fr 1fr 1fr; gap: 0.8rem; align-items: center; padding: 0.55rem 0; border-bottom: 1px solid #f0eaf8; }
 .country:last-child { border-bottom: none; }
-.country-name { font-weight: 600; font-size: 1.15rem; color: #5b4b8a; }
-.col { display: flex; align-items: center; gap: 0.7rem; }
-.col .icon { width: 48px; height: 48px; border-radius: 10px; flex-shrink: 0; font-size: 1.3rem; }
-.col p { font-size: 0.9rem; }
-.alignment { grid-column: 1 / -1; text-align: center; font-size: 0.9rem; font-weight: 500; margin-top: 0.3rem; }
+.country-name { font-weight: 600; font-size: 1.1rem; color: #5b4b8a; }
+.col { display: flex; align-items: center; gap: 0.6rem; }
+.col .icon { width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0; font-size: 1.2rem; }
+.col p { font-size: 0.85rem; }
+.alignment { grid-column: 1 / -1; text-align: center; font-size: 0.85rem; font-weight: 500; margin-top: 0.25rem; }
 .strong { color: #059669; }
 .partial { color: #d97706; }
 .gap { color: #dc2626; }
-.footer { margin-top: 1.2rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
+.footer { margin-top: 1rem; text-align: center; font-size: 0.8rem; color: var(--muted); }
 .footer a { color: #7c6aad; text-decoration: none; }
 @media (max-width: 900px) {
-  .country { grid-template-columns: 1fr; gap: 0.5rem; }
+  .country { grid-template-columns: 1fr; gap: 0.4rem; }
   .alignment { text-align: left; }
 }
 </style>
@@ -110,6 +110,14 @@ header p { color: var(--muted); font-size: 1rem; margin-top: 0.3rem; }
       <div class="col"><div class="icon" style="background:#d1fae5">🤝</div><p>Limited attitude data; active systems</p></div>
     </div>
     <div class="alignment gap">More negative: <strong>Data gap</strong> — insufficient evidence</div>
+
+    <div class="country">
+      <div class="country-name">South Africa</div>
+      <div class="col"><div class="icon" style="background:#fee2e2">⚡</div><p>Problem-focused framing of schizophrenia; cultural misconceptions</p></div>
+      <div class="col"><div class="icon" style="background:#fce7f3">🎬</div><p>Soapies (e.g. Skeem Saam) show positive storylines; limited film studies</p></div>
+      <div class="col"><div class="icon" style="background:#fee2e2">🚫</div><p>High stigma; masculinity barriers; low help-seeking</p></div>
+    </div>
+    <div class="alignment partial">More negative: <strong>Legacy</strong> — news problem-focused; TV can humanise</div>
   </div>
 
   <div class="footer">
